@@ -11,7 +11,7 @@
 #define TEXT_SPEED_FAST_MODIFIER     1
 #define TEXT_SPEED_INSTANT_MODIFIER  12
 
-// Instant text is now controlled by the in-game Options menu.
+// Instant text is controlled by the in-game Options menu.
 #define TEXT_SPEED_INSTANT           FALSE
 
 // Flag used by the Instant Text option.
